@@ -192,4 +192,6 @@ Net: it earned a place in my local stack — the reproducible scoring alone is w
 
 ## 4. Video
 
-<!-- Paste your link here: screen recording up to 3 minutes, with your voice, showing `make fight` / `uv run fight.py` running, your fight card, and what you changed in `team.yml` and why. -->
+## Section 4: Video
+
+Video walkthrough (unlisted): https://youtu.be/VF8xlvPIVls?si=QGiy5nTTU_nlEAqf
